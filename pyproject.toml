@@ -1,8 +1,0 @@
-[project]
-name = "affective-reading-surprisal-workflow"
-version = "0.2.0"
-description = "Public workflow for reading-time, surprisal, and contextual affect features"
-requires-python = ">=3.10"
-
-[tool.pytest.ini_options]
-pythonpath = ["src"]
