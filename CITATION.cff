@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this repository as research software."
+title: "Affective Reading Surprisal: Public Research Workflow"
+type: software
+version: 0.2.0
+date-released: 2026-08-04
+authors:
+  - family-names: Zhong
+    given-names: Yanlu
+repository-code: "https://github.com/Yanlu-Zhong/Affective-Reading-Surprisal"
+license: MIT
+keywords:
+  - psycholinguistics
+  - reading time
+  - language-model surprisal
+  - affective context
+  - robust inference

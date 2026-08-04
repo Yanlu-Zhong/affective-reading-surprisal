@@ -1,0 +1,13 @@
+{
+  "rows": 1926,
+  "participants": 18,
+  "tokens": 107,
+  "texts": 4,
+  "sentences": 16,
+  "entries": 35,
+  "analysis_rows": 1796,
+  "analysis_tokens": 103,
+  "ngram_order": 3,
+  "n_permutations": 100,
+  "data_status": "synthetic demonstration only"
+}
